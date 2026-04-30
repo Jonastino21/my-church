@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Royal Cathedral palette */
+    --background: 220 60% 6%;
+    --foreground: 42 38% 92%;
+
+    --midnight: 220 60% 6%;
+    --midnight-deep: 222 70% 4%;
+    --royal: 222 55% 18%;
+    --royal-light: 218 45% 28%;
+
+    --gold: 42 55% 54%;
+    --gold-bright: 44 70% 62%;
+    --gold-soft: 42 35% 75%;
+
+    --ivory: 42 38% 94%;
+    --stone: 220 12% 70%;
+
+    --card: 222 50% 10%;
+    --card-foreground: 42 38% 92%;
+
+    --popover: 222 50% 10%;
+    --popover-foreground: 42 38% 92%;
+
+    --primary: 42 55% 54%;
+    --primary-foreground: 220 60% 6%;
+
+    --secondary: 222 55% 18%;
+    --secondary-foreground: 42 38% 94%;
+
+    --muted: 222 30% 14%;
+    --muted-foreground: 220 12% 70%;
+
+    --accent: 42 55% 54%;
+    --accent-foreground: 220 60% 6%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 42 38% 94%;
+
+    --border: 222 30% 20%;
+    --input: 222 30% 16%;
+    --ring: 42 55% 54%;
+
+    --radius: 0.25rem;
+
+    --gradient-royal: linear-gradient(135deg, hsl(222 70% 4%) 0%, hsl(222 55% 14%) 50%, hsl(220 60% 6%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(42 55% 54%) 0%, hsl(44 70% 62%) 100%);
+    --gradient-overlay: linear-gradient(180deg, hsl(220 70% 4% / 0.3) 0%, hsl(220 70% 4% / 0.85) 60%, hsl(220 70% 4%) 100%);
+    --gradient-radial-gold: radial-gradient(circle at 50% 0%, hsl(42 55% 54% / 0.18), transparent 60%);
+
+    --shadow-gold: 0 10px 40px -10px hsl(42 55% 54% / 0.35);
+    --shadow-deep: 0 25px 60px -15px hsl(220 70% 2% / 0.7);
+
+    --sidebar-background: 220 60% 6%;
+    --sidebar-foreground: 42 38% 92%;
+    --sidebar-primary: 42 55% 54%;
+    --sidebar-primary-foreground: 220 60% 6%;
+    --sidebar-accent: 222 30% 14%;
+    --sidebar-accent-foreground: 42 38% 92%;
+    --sidebar-border: 222 30% 20%;
+    --sidebar-ring: 42 55% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4, h5 {
+    @apply font-display tracking-tight;
+  }
+  ::selection { @apply bg-primary/40 text-foreground; }
+}
+
+@layer components {
+  .container-prose { @apply max-w-7xl mx-auto px-6 md:px-10; }
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-primary font-medium;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-8 bg-primary;
+  }
+  .gold-text {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .ornament {
+    @apply flex items-center justify-center gap-4 text-primary/70;
+  }
+  .ornament::before, .ornament::after {
+    content: "";
+    @apply h-px w-16 bg-primary/40;
+  }
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.9s cubic-bezier(.2,.7,.2,1), transform 0.9s cubic-bezier(.2,.7,.2,1);
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .text-balance { text-wrap: balance; }
+  .bg-noise {
+    background-image: radial-gradient(hsl(42 55% 54% / 0.04) 1px, transparent 1px);
+    background-size: 4px 4px;
+  }
+}
