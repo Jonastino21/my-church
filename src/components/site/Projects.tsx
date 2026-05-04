@@ -17,7 +17,7 @@ export const Projects = () => {
             Building <span className="italic gold-text">a legacy</span> beyond walls.
           </h2>
           <p className="mt-6 text-stone text-lg leading-relaxed">
-            From sanctuaries to schools, orphanages to outreaches — these are the kingdom initiatives our family is building together.
+            From sanctuaries to schools, orphanages to outreaches, these are the kingdom initiatives our family is building together.
           </p>
         </div>
 

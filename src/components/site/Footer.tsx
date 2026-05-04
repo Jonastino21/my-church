@@ -1,5 +1,5 @@
 import { Instagram, Facebook, Youtube } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/log.png";
 
 export const Footer = () => {
   return (
@@ -10,7 +10,7 @@ export const Footer = () => {
             <div className="flex items-center gap-3">
               <img src={logo} alt="" className="h-12 w-auto" />
               <div>
-                <div className="font-display text-2xl text-ivory">Royal Chapel</div>
+                <div className="font-display text-2xl text-ivory">Royal Chapel International</div>
                 <div className="text-[10px] uppercase tracking-[0.25em] text-primary/80">House of His Glory</div>
               </div>
             </div>
@@ -29,7 +29,7 @@ export const Footer = () => {
           <div className="md:col-span-3">
             <h4 className="text-xs uppercase tracking-[0.25em] text-primary mb-5">Service Times</h4>
             <ul className="space-y-3 text-sm text-stone">
-              <li><span className="text-ivory">Sunday</span> · 9 & 11 AM</li>
+              <li><span className="text-ivory">Sunday</span> · 9 AM</li>
               <li><span className="text-ivory">Wednesday</span> · 7 PM</li>
               <li><span className="text-ivory">Friday</span> · 8 PM</li>
             </ul>
@@ -47,16 +47,15 @@ export const Footer = () => {
           <div className="md:col-span-2">
             <h4 className="text-xs uppercase tracking-[0.25em] text-primary mb-5">Contact</h4>
             <ul className="space-y-3 text-sm text-stone">
-              <li>12 Cathedral Ave</li>
+              <li>TANJOMBATO OSTIE</li>
               <li>+1 (555) 240-7700</li>
-              <li className="break-all">hello@royalchapel.church</li>
+              <li className="break-all">royalchapel@gmail.com</li>
             </ul>
           </div>
         </div>
 
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone">
-          <p>© {new Date().getFullYear()} Royal Chapel. All rights reserved.</p>
-          <p className="font-display italic text-primary/80">Soli Deo Gloria — To God alone be the glory.</p>
+          <p>© {new Date().getFullYear()} Royal Chapel International. All rights reserved.</p>
         </div>
       </div>
     </footer>

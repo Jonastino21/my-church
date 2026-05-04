@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/log.png";
 
 const links = [
   { href: "#story", label: "Our Story" },
@@ -9,7 +9,7 @@ const links = [
   { href: "#sermons", label: "Sermons" },
   { href: "#pastor", label: "Pastor" },
   { href: "#ministries", label: "Ministries" },
-  { href: "#projects", label: "Projects" },
+  // { href: "#projects", label: "Projects" },
 ];
 
 export const Header = () => {
@@ -33,7 +33,7 @@ export const Header = () => {
         <a href="#top" className="flex items-center gap-3 group">
           <img src={logo} alt="Royal Chapel" className="h-11 w-auto drop-shadow-[0_0_12px_hsl(var(--gold)/0.3)] transition-transform group-hover:scale-105" />
           <div className="leading-tight">
-            <div className="font-display text-xl text-ivory tracking-wide">Royal Chapel</div>
+            <div className="font-display text-xl text-ivory tracking-wide">Royal Chapel International</div>
             <div className="text-[10px] uppercase tracking-[0.25em] text-primary/80">House of His Glory</div>
           </div>
         </a>

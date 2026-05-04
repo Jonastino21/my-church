@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ChevronDown } from "lucide-react";
-import hero from "@/assets/hero-cathedral.jpg";
+import hero from "@/assets/test.jpg";
 
 export const Hero = () => {
   return (

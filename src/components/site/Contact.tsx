@@ -16,10 +16,16 @@ export const Contact = () => {
   };
 
   const info = [
-    { icon: MapPin, label: "Visit Us", value: "12 Cathedral Avenue, Kingdom District" },
+    { icon: MapPin, label: "Visit Us", value: "TANJOMBATO OSTIE " },
     { icon: Phone, label: "Call", value: "+1 (555) 240-7700" },
     { icon: Mail, label: "Email", value: "hello@royalchapel.church" },
     { icon: Clock, label: "Office Hours", value: "Tue – Fri · 10:00 AM – 6:00 PM" },
+  ];
+
+  const socials = [
+    { icon: Instagram, href: "https://www.instagram.com/elishaowusu/", label: "Instagram" },
+    { icon: Facebook, href: "https://www.facebook.com/prophetuc", label: "Facebook" },
+    { icon: Youtube, href: "#", label: "YouTube" },
   ];
 
   return (
@@ -32,7 +38,7 @@ export const Contact = () => {
               We'd love to <span className="italic gold-text">hear from you</span>.
             </h2>
             <p className="mt-6 text-stone text-lg leading-relaxed">
-              Whether you're seeking prayer, planning a visit or simply curious — every message is read and answered with care.
+              Whether you're seeking prayer, planning a visit or simply curious, every message is read and answered with care.
             </p>
 
             <div className="mt-12 space-y-6">
@@ -50,11 +56,13 @@ export const Contact = () => {
             </div>
 
             <div className="mt-12 flex gap-4">
-              {[Instagram, Facebook, Youtube].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  aria-label="Social link"
+              {socials.map(({ icon: Icon, href, label }) => (
+               <a 
+                  key={label}
+                  href={href}
+                  aria-label={label}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-11 h-11 border border-primary/30 flex items-center justify-center text-ivory/80 hover:bg-gradient-gold hover:text-primary-foreground hover:border-transparent transition-all"
                 >
                   <Icon size={16} />

@@ -1,9 +1,22 @@
-import worship from "@/assets/worship.jpg";
+// Story.jsx
+import worship from "@/assets/tes.png";
 
 const pillars = [
-  { n: "01", title: "Vision", body: "To raise a generation that walks in the fullness of God's calling, transforming cities and nations through the unshakable Gospel of Christ." },
-  { n: "02", title: "Mission", body: "To love, equip and send disciples — establishing a house of prayer, worship and revival accessible to every soul that seeks Him." },
-  { n: "03", title: "Values", body: "Reverence in worship. Excellence in service. Compassion in community. Boldness in faith. Integrity in all things." },
+  {
+    n: "01",
+    title: "Mission",
+    body: "Winning souls and setting captives free through evangelization, healing crusades and the unrestrained move of the Holy Spirit.",
+  },
+  {
+    n: "02",
+    title: "Presence",
+    body: "Headquartered in Tanjombato since 2017, with a branch in Talatamaty, and large-scale gatherings at the Palais des Sports Mahamasina.",
+  },
+  {
+    n: "03",
+    title: "Social Engagement",
+    body: "Beyond the altar, the church actively serves the most vulnerable, distributing basic necessities (PPN) and supplies to those in need across the community.",
+  },
 ];
 
 export const Story = () => {
@@ -24,7 +37,7 @@ export const Story = () => {
                 className="relative w-full h-[560px] object-cover shadow-deep border border-primary/20"
               />
               <div className="absolute -bottom-8 -right-8 hidden md:block bg-midnight-deep border border-primary/30 px-8 py-6 shadow-gold">
-                <div className="font-display text-5xl gold-text">25+</div>
+                <div className="font-display text-5xl gold-text">7+</div>
                 <div className="text-xs uppercase tracking-[0.25em] text-stone mt-1">Years of Faith</div>
               </div>
             </div>
@@ -36,9 +49,8 @@ export const Story = () => {
               A house built on <span className="italic gold-text">unwavering faith</span>.
             </h2>
             <p className="mt-8 text-lg text-stone leading-relaxed">
-              Royal Chapel was born from a single, holy desire — to create a sanctuary where every heart, regardless of past or present, could encounter the living God. For more than two decades, our doors have remained open, our altar lit, and our worship undimmed.
+              Born in Ghana and planted in Madagascar in 2017, Royal Chapel International grew from a single altar call into a movement that now gathers thousands across the island. A church where the supernatural is expected, the broken find wholeness, and no one is turned away.
             </p>
-
             <div className="mt-12 space-y-8">
               {pillars.map((p) => (
                 <div key={p.n} className="group flex gap-6 pb-8 border-b border-primary/15 last:border-0">

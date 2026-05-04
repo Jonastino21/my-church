@@ -1,7 +1,7 @@
 const services = [
-  { day: "Sunday", name: "Glory Service", time: "9:00 AM & 11:00 AM", desc: "Our main weekly worship — anointed praise, the preached Word, and Holy Communion." },
-  { day: "Wednesday", name: "Word & Prayer", time: "7:00 PM", desc: "Midweek teaching, intercession and a deep dive into the Scriptures." },
-  { day: "Friday", name: "Royal Encounter", time: "8:00 PM", desc: "A night of worship, deliverance, prophecy and the manifest presence of God." },
+  { day: "Sunday", name: "Glory Service", time: "9:00 AM", desc: "Our main weekly worship: anointed praise, the preached Word, and Holy Communion." },
+  { day: "Wednesday", name: "Word & Prayer", time: "2:00 PM", desc: "Midweek teaching, intercession and a deep dive into the Scriptures." },
+  { day: "Friday", name: "Royal Encounter", time: "2:00 PM", desc: "Prophecy and the manifest presence of God." },
 ];
 
 export const Programs = () => {
@@ -14,7 +14,7 @@ export const Programs = () => {
             Gather with us, <span className="italic gold-text">weekly</span>.
           </h2>
           <p className="mt-6 text-stone text-lg leading-relaxed">
-            Every service is an invitation — to encounter, to be restored, to be sent.
+            Every service is an invitation to encounter, to be restored, to be sent.
           </p>
         </div>
 

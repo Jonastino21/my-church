@@ -16,7 +16,7 @@ const Index = () => {
   useReveal();
 
   useEffect(() => {
-    document.title = "Royal Chapel — A Living House of Worship";
+    document.title = "Royal Chapel International";
     const setMeta = (name: string, content: string) => {
       let tag = document.querySelector(`meta[name="${name}"]`);
       if (!tag) {
@@ -38,7 +38,7 @@ const Index = () => {
       }
       tag.setAttribute("content", content);
     };
-    setOg("og:title", "Royal Chapel — A Living House of Worship");
+    setOg("og:title", "Royal Chapel International");
     setOg("og:description", "Where Heaven meets His people. Join our worship services and ministries.");
     setOg("og:type", "website");
 
@@ -78,7 +78,7 @@ const Index = () => {
       <Pastor />
       <Ministries />
       <Donate />
-      <Projects />
+      {/* <Projects /> */}
       <Contact />
       <Footer />
     </main>

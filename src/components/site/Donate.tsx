@@ -5,7 +5,7 @@ import bible from "@/assets/bible.jpg";
 const tiers = [
   { label: "Tithe", desc: "Honour the Lord with the firstfruits of your increase." },
   { label: "Offering", desc: "A free-will gift sown into the work of the ministry." },
-  { label: "Building Fund", desc: "Stones for the temple — we are building together." },
+  { label: "Building Fund", desc: "Stones for the temple,we are building together." },
 ];
 
 export const Donate = () => {
@@ -26,7 +26,7 @@ export const Donate = () => {
             Every seed you sow <span className="italic gold-text">moves Heaven</span>.
           </h2>
           <p className="mt-8 text-stone text-lg leading-relaxed">
-            Your giving fuels the Gospel, sustains the orphan, builds the temple and sends the missionary. Give cheerfully — God loves a willing heart, and we steward every gift with prayerful care.
+            Your giving fuels the Gospel, sustains the orphan, builds the temple and sends the missionary. Give cheerfully, God loves a willing heart, and we steward every gift with prayerful care.
           </p>
         </div>
 
